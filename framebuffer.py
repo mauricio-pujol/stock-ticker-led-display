@@ -34,6 +34,11 @@ class FrameBuffer:
         if 0 <= x < self.width and 0 <= y < self.height:
             self._pixels[y][x] = color
 
+    def fill_rect(self, x: int, y: int, w: int, h: int, color: RGB) -> None:
+        for yy in range(y, y + h):
+            for xx in range(x, x + w):
+                self.set_pixel(xx, yy, color)
+
     def get_pixel(self, x: int, y: int) -> RGB:
         return self._pixels[y][x]
 
