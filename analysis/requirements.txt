@@ -1,0 +1,3 @@
+# Extra deps for the analysis scripts (not needed by the display app).
+# pandas / numpy already come transitively via yfinance.
+matplotlib>=3.7
